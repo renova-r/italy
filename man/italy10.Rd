@@ -4,7 +4,7 @@
 \name{italy10}
 \alias{italy10}
 \title{Italian Survey on Household and Wealth, 2010}
-\format{A data frame with 11 variables: \code{parent}, \code{sex}, \code{anasc}, \code{nascreg}, ' \code{cit}, \code{acom4c}, \code{studio}, code{q}, code{qual}, code{sett}, code{ireg}. There is an additional variable \code{id} that is the unique identifier for the data set.
+\format{A data frame with 11 variables: \code{parent}, \code{sex}, \code{anasc}, \code{nascreg}, ' \code{cit}, \code{acom4c}, \code{studio}, \code{q}, \code{qual}, \code{sett}, \code{ireg}. There is an additional variable \code{id} that is the unique identifier for the data set.
 Common models
 
 This data set has one year's worth of data.
@@ -25,9 +25,8 @@ dim(italy10)
 \references{
 Steorts (2015), Bayesian Analysis
 }
-\keyword{datasets,}
+\keyword{datasets}
 \keyword{entity}
-\keyword{linkage,}
+\concept{linkage}
 \keyword{record}
 \keyword{resolution}
-
